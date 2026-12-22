@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="eyeloom-token" content="{{token}}">
+<title>Eyeloom</title>
+<link rel="icon" href="eyeloom.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="index" aria-label="Techniques">
+  <header>
+    <button id="home" title="Back to the full map"><img src="eyeloom.svg" alt="">Eyeloom</button>
+  </header>
+  <button id="add" class="act main">Add an image</button>
+  <label class="search"><span class="sr">Search techniques and images</span>
+    <input id="q" type="search" placeholder="Search" autocomplete="off"></label>
+  <fieldset id="sets"><legend class="sr">Whose work to show</legend>
+    <label><input type="radio" name="set" value="all" checked><span>All</span></label>
+    <label><input type="radio" name="set" value="ours"><span>My work</span></label>
+    <label><input type="radio" name="set" value="study"><span>Study</span></label>
+  </fieldset>
+  <nav id="list"></nav>
+  <footer>
+    <button id="open-folder">Open library folder</button>
+    <button id="choose-folder">Use another folder</button>
+    <button id="remove-samples">Remove sample images</button>
+    <p id="folder"></p>
+    <p>Eyeloom {{version}}</p>
+  </footer>
+</aside>
+<main id="stage">
+  <canvas id="map" aria-label="Map of images linked to the techniques they use. The same content is in the list."></canvas>
+  <button id="menu" aria-expanded="false" aria-controls="index">Techniques</button>
+  <button id="back" hidden>Full map</button>
+  <p id="hint">Pick a technique to see who uses it. Drop an image here to add it.</p>
+</main>
+<aside id="detail" aria-live="polite" hidden></aside>
+
+<dialog id="editor" aria-labelledby="ed-head">
+  <form method="dialog">
+    <div class="view">
+      <img id="ed-img" alt="">
+      <video id="ed-video" controls muted playsinline></video>
+      <button type="button" id="ed-pick" class="drop">Drop an image or video here, or click to choose one</button>
+      <p id="ed-tip" hidden>Pause on the frame you want to keep.</p>
+      <input id="ed-file" type="file" accept="image/*,video/mp4,video/webm" hidden>
+    </div>
+    <div class="fields">
+      <h1 id="ed-head">Add an image</h1>
+      <label>Title<input id="ed-title" maxlength="120" autocomplete="off"></label>
+      <label>Project or source<input id="ed-project" maxlength="120" autocomplete="off"></label>
+      <fieldset><legend>Whose work is it?</legend>
+        <label class="pick"><input type="radio" name="ed-set" value="own"><span>Mine</span></label>
+        <label class="pick"><input type="radio" name="ed-set" value="client"><span>Made for a client</span></label>
+        <label class="pick"><input type="radio" name="ed-set" value="study"><span>Someone else's, to study</span></label>
+      </fieldset>
+      <fieldset><legend>Techniques, strongest first (up to 4)</legend><div id="ed-tech"></div></fieldset>
+      <label>Why does it work?<textarea id="ed-read" rows="3" maxlength="600" placeholder="One plain sentence"></textarea></label>
+      <p id="ed-error" class="error" role="alert"></p>
+      <div class="buttons"><button type="button" id="ed-cancel" class="act">Cancel</button><button type="submit" id="ed-save" class="act main">Save image</button></div>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="brief" aria-labelledby="br-head">
+  <form method="dialog">
+    <h1 id="br-head">Campaign brief</h1>
+    <p class="sub" id="br-tech"></p>
+    <label>What is it for?<input id="br-what" placeholder="Product, offer or idea" autocomplete="off"></label>
+    <label>Who should care?<input id="br-who" autocomplete="off"></label>
+    <label>The one message<input id="br-say" autocomplete="off"></label>
+    <label>Format<input id="br-format" placeholder="Reel, carousel, poster" autocomplete="off"></label>
+    <label>Rules to always respect (saved for next time)<textarea id="br-rules" rows="3"></textarea></label>
+    <div class="buttons"><button type="submit" class="act">Close</button><button type="button" id="br-copy" class="act main">Copy the brief</button></div>
+  </form>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

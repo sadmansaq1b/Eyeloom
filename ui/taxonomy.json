@@ -1,0 +1,405 @@
+{
+ "jobs": [
+  {
+   "id": "stop",
+   "name": "Stop",
+   "line": "Win the first half second"
+  },
+  {
+   "id": "guide",
+   "name": "Guide",
+   "line": "Steer the eye to the point"
+  },
+  {
+   "id": "group",
+   "name": "Group",
+   "line": "Make parts read as one"
+  },
+  {
+   "id": "deepen",
+   "name": "Deepen",
+   "line": "Give the frame space and weight"
+  },
+  {
+   "id": "mean",
+   "name": "Mean",
+   "line": "Say it without explaining it"
+  },
+  {
+   "id": "feel",
+   "name": "Feel",
+   "line": "Set the tone before the words"
+  }
+ ],
+ "techniques": [
+  {
+   "job": "stop",
+   "id": "scale",
+   "name": "Scale shift",
+   "what": "One thing is far bigger or smaller than we expect it to be.",
+   "use": "Make the idea enormous and the viewer small, or shrink the problem until it looks silly.",
+   "motion": "Start tight on a detail, then pull back until the true size lands.",
+   "watch": "Needs a size cue, such as a figure, a door or a hand. Without one, big just looks close."
+  },
+  {
+   "job": "stop",
+   "id": "lone",
+   "name": "One against many",
+   "what": "A single element stands apart from a crowd of similar ones.",
+   "use": "Use for positioning: show the category as a row of sameness and the client as the one that differs.",
+   "motion": "Build the crowd first, then let the one arrive or light up last.",
+   "watch": "Change one property only. If colour, size and shape all differ, it reads as clutter."
+  },
+  {
+   "job": "stop",
+   "id": "pop",
+   "name": "Colour pop",
+   "what": "One saturated colour in a frame that is otherwise restrained.",
+   "use": "Spend the accent on the product or the one word that matters, and nowhere else.",
+   "motion": "Hold the frame muted for a beat, then bring the accent in on the key word.",
+   "watch": "Two accents cancel each other out."
+  },
+  {
+   "job": "stop",
+   "id": "glow",
+   "name": "Light in the dark",
+   "what": "The subject is the light source, or the only lit thing, in a dark frame.",
+   "use": "Good for revelation, guidance and hope. Let the lit area be the promise.",
+   "motion": "Fade the world down before the subject lights up.",
+   "watch": "Phones crush blacks. Check that the dark area still has some shape in it."
+  },
+  {
+   "job": "stop",
+   "id": "break",
+   "name": "Pattern break",
+   "what": "A regular pattern is set up, then broken in one place.",
+   "use": "Set up the industry habit as the pattern. The break is your argument.",
+   "motion": "Repeat a move three times, then change it on the fourth.",
+   "watch": "The pattern has to be obvious before the break means anything."
+  },
+  {
+   "job": "stop",
+   "id": "crop",
+   "name": "Tight crop",
+   "what": "The frame cuts in so close that part of the subject is missing.",
+   "use": "Show one honest detail, such as a stitch, an edge or a label, instead of the whole product.",
+   "motion": "Open on the crop as the hook, and reveal the whole only after the question lands.",
+   "watch": "Leave enough that people can still finish the shape in their head."
+  },
+  {
+   "job": "guide",
+   "id": "lines",
+   "name": "Leading lines",
+   "what": "Roads, edges or beams run towards the subject.",
+   "use": "Point architecture, light or a table edge at the offer.",
+   "motion": "Travel along the line. It gives the camera a reason to move.",
+   "watch": "Check where the lines leave the frame. They can lead the eye out too."
+  },
+  {
+   "job": "guide",
+   "id": "centre",
+   "name": "Centre stage",
+   "what": "One subject sits dead centre with nothing competing.",
+   "use": "Use for claims, reveals and logos, when the message is certainty.",
+   "motion": "Slow push in, no drift. Stillness is the point.",
+   "watch": "Every frame centred becomes a slideshow. Save it for the peak."
+  },
+  {
+   "job": "guide",
+   "id": "frame",
+   "name": "Frame within a frame",
+   "what": "A door, arch, window or card frames the subject inside the picture.",
+   "use": "An arch or doorway signals arrival and invitation without a word.",
+   "motion": "Move through the frame into the next scene.",
+   "watch": "Keep the outer frame quieter than what it holds."
+  },
+  {
+   "job": "guide",
+   "id": "hierarchy",
+   "name": "Size hierarchy",
+   "what": "Clear steps in size tell you what to read first, second and third.",
+   "use": "One line at three times the size of everything else. Decide which line before you design.",
+   "motion": "Bring lines in by importance, not from top to bottom.",
+   "watch": "If two things are nearly equal in size, neither one leads."
+  },
+  {
+   "job": "guide",
+   "id": "pointer",
+   "name": "Pointer",
+   "what": "An arrow, beam, needle or callout line indicates the subject.",
+   "use": "Label what the customer never notices: the seam, the ingredient, the step.",
+   "motion": "Draw the callout line, then set the label at its end.",
+   "watch": "One pointer per frame. Five callouts is a manual."
+  },
+  {
+   "job": "guide",
+   "id": "path",
+   "name": "Reading path",
+   "what": "Elements are placed so the eye travels them in order.",
+   "use": "Good for a process, a timeline or a journey the customer takes.",
+   "motion": "Reveal each stop as the path reaches it.",
+   "watch": "Test it: ask someone to read it aloud and see if the order holds."
+  },
+  {
+   "job": "group",
+   "id": "repeat",
+   "name": "Repetition",
+   "what": "The same element repeats until it becomes a texture or a rhythm.",
+   "use": "Turn a logo part into a pattern for tape, lanyards and packaging.",
+   "motion": "Stagger the repeats so the rhythm is seen, not only the result.",
+   "watch": "Give it one place to rest, or it turns into wallpaper."
+  },
+  {
+   "job": "group",
+   "id": "grid",
+   "name": "Visible grid",
+   "what": "The underlying grid or construction lines are left showing.",
+   "use": "Shows care and craft. Good for process posts and identity reveals.",
+   "motion": "Draw the guides first, then let the form settle into them.",
+   "watch": "Only draw real construction. Decorative circles over a logo are a lie people notice."
+  },
+  {
+   "job": "group",
+   "id": "stack",
+   "name": "Stacking",
+   "what": "Parts pile up to show levels, dependency or build-up.",
+   "use": "Explain what rests on what: strategy under design under activation.",
+   "motion": "Place each layer with weight, bottom first.",
+   "watch": "The bottom layer carries the argument, so do not hide it."
+  },
+  {
+   "job": "group",
+   "id": "enclose",
+   "name": "Enclosure",
+   "what": "A box, ring or card holds items together as one set.",
+   "use": "Bundle an offer, or separate your claim from the noise around it.",
+   "motion": "Draw the enclosure around things that are already there.",
+   "watch": "Boxes inside boxes lose the grouping."
+  },
+  {
+   "job": "group",
+   "id": "mirror",
+   "name": "Symmetry",
+   "what": "Two halves balance around an axis.",
+   "use": "Use for justice, trust and calm. Symmetry says considered.",
+   "motion": "Hold still, then tip the balance to show a problem.",
+   "watch": "Perfect symmetry can feel lifeless. One small difference wakes it up."
+  },
+  {
+   "job": "group",
+   "id": "own",
+   "name": "Colour ownership",
+   "what": "One brand colour covers so much that the colour itself is the signature.",
+   "use": "Flood the whole frame with the client's colour and leave the logo small.",
+   "motion": "Cut between brands on full colour fields.",
+   "watch": "Only works if the brand repeats it everywhere, for years."
+  },
+  {
+   "job": "deepen",
+   "id": "layers",
+   "name": "Layered depth",
+   "what": "Foreground, middle and background are clearly separate planes.",
+   "use": "Put something soft in front of the subject so the viewer feels present.",
+   "motion": "Move the planes at different speeds.",
+   "watch": "Three planes are enough."
+  },
+  {
+   "job": "deepen",
+   "id": "low",
+   "name": "Low angle",
+   "what": "The camera looks up, so the subject gains authority.",
+   "use": "Make a small shop, a sign or a package feel like a landmark.",
+   "motion": "Rise slowly from the ground.",
+   "watch": "On people it can turn into arrogance. Use it on work, not egos."
+  },
+  {
+   "job": "deepen",
+   "id": "above",
+   "name": "View from above",
+   "what": "The camera looks down, so layout and relationships become visible.",
+   "use": "Good for systems, maps, flat lays and showing the whole range.",
+   "motion": "Start above for the plan, then drop to eye level for the feeling.",
+   "watch": "Loses emotion quickly. Follow it with something close."
+  },
+  {
+   "job": "deepen",
+   "id": "shadow",
+   "name": "Cast shadow",
+   "what": "The shadow tells part of the story, or gives the object weight and time of day.",
+   "use": "Leaf or lattice shadows place a product in a real morning.",
+   "motion": "Move the light, not the object.",
+   "watch": "Shadows must agree on one light direction."
+  },
+  {
+   "job": "deepen",
+   "id": "haze",
+   "name": "Haze",
+   "what": "Fog, dust or soft air swallows the distance.",
+   "use": "Shows uncertainty, distance or a market nobody can see through yet.",
+   "motion": "Clear the haze as the answer arrives.",
+   "watch": "Low contrast hides text. Put type where the air is even."
+  },
+  {
+   "job": "deepen",
+   "id": "blur",
+   "name": "Shallow focus",
+   "what": "Only one plane is sharp and the rest falls away.",
+   "use": "Direct attention to a texture or a detail while keeping the setting.",
+   "motion": "Pull focus from the problem to the answer.",
+   "watch": "Never blur the thing people need to read."
+  },
+  {
+   "job": "deepen",
+   "id": "reflect",
+   "name": "Reflection",
+   "what": "A surface doubles the subject.",
+   "use": "Adds stillness and quality to a product, or shows the gap between what is and what seems.",
+   "motion": "Let the reflection show a different state from the object.",
+   "watch": "Costly to fake. Wrong reflections look cheap at once."
+  },
+  {
+   "job": "mean",
+   "id": "metaphor",
+   "name": "Visual metaphor",
+   "what": "A concrete object stands in for an abstract idea.",
+   "use": "Finish the sentence: this business is a ... Then show only the object.",
+   "motion": "Let the object do something. An arch falls, a needle finds north.",
+   "watch": "If you have to caption the metaphor, choose another."
+  },
+  {
+   "job": "mean",
+   "id": "swap",
+   "name": "Substitution",
+   "what": "One part of a familiar scene is replaced by something else.",
+   "use": "Swap one part of the scene with the product or the problem.",
+   "motion": "Hold the familiar version for a beat, then swap.",
+   "watch": "Change only one part, and keep its position and scale."
+  },
+  {
+   "job": "mean",
+   "id": "fuse",
+   "name": "Fused form",
+   "what": "Two ideas share a single shape.",
+   "use": "The strongest route for a logo, a cover or a campaign key visual.",
+   "motion": "Show the two sources, then merge them once.",
+   "watch": "Both ideas must be readable without help."
+  },
+  {
+   "job": "mean",
+   "id": "missing",
+   "name": "Missing piece",
+   "what": "Something is left out and the gap does the talking.",
+   "use": "Show what happens without the thing you sell. Honest, because the consequence is real.",
+   "motion": "Take the piece away and let the result play out.",
+   "watch": "The gap must be in the most important place."
+  },
+  {
+   "job": "mean",
+   "id": "contrast",
+   "name": "Side by side",
+   "what": "Two states sit together so the difference is the message.",
+   "use": "Then and now, promise and delivery, their way and yours.",
+   "motion": "Keep the camera locked and change only the state.",
+   "watch": "Same angle, same light, or the comparison is unfair."
+  },
+  {
+   "job": "mean",
+   "id": "word",
+   "name": "Word as image",
+   "what": "The letters themselves act out the meaning.",
+   "use": "One word that behaves: it erodes, tips over, lights up.",
+   "motion": "Animate the property the word describes.",
+   "watch": "One word per piece. Never distort Qur'anic text or the names of Allah."
+  },
+  {
+   "job": "mean",
+   "id": "xray",
+   "name": "X-ray view",
+   "what": "The surface comes off and shows the structure inside.",
+   "use": "Reveal the work clients never see: strategy, sourcing, method.",
+   "motion": "Sweep from surface to wireframe in one move.",
+   "watch": "What you reveal has to be true."
+  },
+  {
+   "job": "mean",
+   "id": "persona",
+   "name": "Personification",
+   "what": "An object behaves with human feeling or posture.",
+   "use": "Give the product or the problem a stance instead of showing a person.",
+   "motion": "Small, late reactions feel alive.",
+   "watch": "Turns childish fast. Keep faces off it, posture is enough."
+  },
+  {
+   "job": "mean",
+   "id": "rhyme",
+   "name": "Shape rhyme",
+   "what": "Two different things share an outline, so they feel related.",
+   "use": "Pair the product with something the audience already loves that has the same shape.",
+   "motion": "Match cut from one to the other in the same position.",
+   "watch": "Match the outline first. Colour can differ."
+  },
+  {
+   "job": "feel",
+   "id": "mono",
+   "name": "One-colour world",
+   "what": "Everything sits inside a single hue.",
+   "use": "Fast way to make a mixed set of images feel like one campaign.",
+   "motion": "Change the hue only when the chapter changes.",
+   "watch": "Keep a full range from dark to light, or it goes flat."
+  },
+  {
+   "job": "feel",
+   "id": "warmcool",
+   "name": "Warm against cool",
+   "what": "A warm light sits against a cool world, or the reverse.",
+   "use": "Warm marks the safe, human or true thing. Keep it consistent across the campaign.",
+   "motion": "Let the warm area grow as trust grows.",
+   "watch": "Orange and teal everywhere is a cliche. Keep the warm part small."
+  },
+  {
+   "job": "feel",
+   "id": "trace",
+   "name": "Human trace",
+   "what": "A person is felt through a hand, a back, clothing or a used object.",
+   "use": "Gives warmth without showing a face, which fits our people rules.",
+   "motion": "Let the hand enter, act and leave.",
+   "watch": "Modest, never mixed-gender, no eyes or nose visible."
+  },
+  {
+   "job": "feel",
+   "id": "texture",
+   "name": "Tactile surface",
+   "what": "Paper, fabric, stone or grain you can almost touch.",
+   "use": "Shows quality without the word quality. Good for food, clothing and craft.",
+   "motion": "Move a raking light across the surface.",
+   "watch": "Texture added on top at random looks like a filter."
+  },
+  {
+   "job": "feel",
+   "id": "quiet",
+   "name": "Quiet space",
+   "what": "Most of the frame is left empty on purpose.",
+   "use": "Signals confidence. Give one sentence the room others give ten.",
+   "motion": "Hold longer than feels comfortable.",
+   "watch": "Empty is not unfinished. Align what remains precisely."
+  },
+  {
+   "job": "feel",
+   "id": "geometry",
+   "name": "Islamic geometry",
+   "what": "Star, lattice and arch patterns carry identity and order.",
+   "use": "Use as structure: a light source, a lens, a doorway. Not as a border.",
+   "motion": "Build it from its construction lines.",
+   "watch": "Get the geometry right. A wrong eight-fold star is noticed."
+  },
+  {
+   "job": "feel",
+   "id": "motion",
+   "name": "Motion trace",
+   "what": "Blur, streaks or trails record movement in a still.",
+   "use": "Shows speed, change or time passing while one thing stays sharp.",
+   "motion": "Use a long shutter look on the change, a crisp one on the constant.",
+   "watch": "Keep one element still, or there is nothing to measure the speed against."
+  }
+ ]
+}
